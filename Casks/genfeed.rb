@@ -1,6 +1,6 @@
 cask "genfeed" do
   version "0.1.1"
-  sha256 "518dc7f851f26b6cc4485602a0012eabc426adb7bf3b3084c0fb3a8d9673735b"
+  sha256 "e9d20b5384e54f8ca93b1277c8cc1fb42f771e1935ccc2ecc7028e57ad639459"
 
   url "https://github.com/genfeedai/genfeed.ai/releases/download/desktop-v#{version}/GenFeed-#{version}-arm64.dmg",
       verified: "github.com/genfeedai/genfeed.ai/"
