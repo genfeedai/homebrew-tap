@@ -1,10 +1,10 @@
 cask "genfeed" do
-  version "0.1.1"
-  sha256 "e9d20b5384e54f8ca93b1277c8cc1fb42f771e1935ccc2ecc7028e57ad639459"
+  version "0.1.4"
+  sha256 "bb210903ce39740c4601d008dac08feff431cd641dc5b55197c632a44f31fd62"
 
-  url "https://github.com/genfeedai/genfeed.ai/releases/download/desktop-v#{version}/GenFeed-#{version}-arm64.dmg",
+  url "https://github.com/genfeedai/genfeed.ai/releases/download/desktop-v#{version}/Genfeed-#{version}-arm64.dmg",
       verified: "github.com/genfeedai/genfeed.ai/"
-  name "GenFeed"
+  name "Genfeed"
   desc "AI content studio: generate, review, schedule, and publish from one workspace"
   homepage "https://genfeed.ai/"
 
@@ -24,10 +24,10 @@ cask "genfeed" do
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
-  app "GenFeed.app"
+  app "Genfeed.app"
 
   zap trash: [
-    "~/Library/Application Support/GenFeed",
+    "~/Library/Application Support/Genfeed",
     "~/Library/Caches/ai.genfeed.desktop",
     "~/Library/HTTPStorages/ai.genfeed.desktop",
     "~/Library/Preferences/ai.genfeed.desktop.plist",
